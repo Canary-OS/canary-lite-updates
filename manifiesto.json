@@ -1,9 +1,9 @@
 {
-  "version": "0.8.2",
+  "version": "0.8.3",
   "fecha": "2026-12-20",
-  "notas": "CanaryOS Lite 0.8.2: logotipo orbe al arrancar y al apagar/reiniciar el sistema instalado, sin textos Loading/[OK]; Canary Antivirus corregido (configuracion valida, Actualizar firmas sin contrasena).",
-  "paquete_url": "https://github.com/Canary-OS/canary-lite-update/releases/download/v0.8.2/canaryos-0.8.2.tar.gz",
-  "sha256": "645cc9693d1cd5747dc74eba98ecf7209d276a831438813279f21dec2e8cfead",
+  "notas": "CanaryOS Lite 0.8.3",
+  "paquete_url": "https://github.com/Canary-OS/canary-lite-update/releases/download/v0.8.3/canaryos-0.8.3.tar.gz",
+  "sha256": "b49580aa4297243f2f3d75036cb95111a2aa20c90b1329907c8473b6ef48c23d",
   "reinicio": true,
-  "postinst": "/usr/local/bin/canaryos-postinst-082"
+  "postinst": "/usr/local/bin/canaryos-postinst-083"
 }
