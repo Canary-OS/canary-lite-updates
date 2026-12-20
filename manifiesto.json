@@ -1,1 +1,9 @@
-{"fecha":"2026-12-19","notas":"Sin actualización nueva todavía. Este manifiesto es el inicial del repositorio: cuando se publique una versión mayor, aquí aparecerá y CanaryOS Update avisará solo.","paquete_url":"https://github.com/Canary-OS/canaryos-lite-updates/releases/download/v0.5/canaryos-0.5.tar.gz","reinicio":false,"sha256":"0000000000000000000000000000000000000000000000000000000000000000","version":"0.5"}
+{
+  "version": "0.8.2",
+  "fecha": "2026-12-20",
+  "notas": "CanaryOS Lite 0.8.2: logotipo orbe al arrancar y al apagar/reiniciar el sistema instalado, sin textos Loading/[OK]; Canary Antivirus corregido (configuracion valida, Actualizar firmas sin contrasena).",
+  "paquete_url": "https://github.com/Canary-OS/canary-lite-update/releases/download/v0.8.2/canaryos-0.8.2.tar.gz",
+  "sha256": "645cc9693d1cd5747dc74eba98ecf7209d276a831438813279f21dec2e8cfead",
+  "reinicio": true,
+  "postinst": "/usr/local/bin/canaryos-postinst-082"
+}
