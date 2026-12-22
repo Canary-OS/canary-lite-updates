@@ -1,10 +1,10 @@
 {
-  "version": "0.9.0",
+  "version": "0.9.1",
   "fecha": "2026-12-22",
-  "notas": "CanaryOS Lite 0.9.0",
-  "paquete_url": "https://github.com/Canary-OS/canary-lite-updates/releases/download/v0.9.0/canaryos-0.9.0.tar.gz",
-  "sha256": "6230cd086df67f43cf2f5017b74d23d17399757538a0aa04d7bc5507f5f3ee36",
-  "tamano": 192422373,
+  "notas": "CanaryOS Lite 0.9.1",
+  "paquete_url": "https://github.com/Canary-OS/canary-lite-updates/releases/download/v0.9.1/canaryos-0.9.1.tar.gz",
+  "sha256": "6868d5a092f4cfb54b4e6fe8e234dd3dbcc038b12c64ad2cc15ab1812b2f5158",
+  "tamano": 192430765,
   "reinicio": true,
-  "postinst": "/usr/local/bin/canaryos-postinst-090"
+  "postinst": "/usr/local/bin/canaryos-postinst-091"
 }
