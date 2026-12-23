@@ -1,10 +1,10 @@
 {
   "version": "1.0.2",
   "fecha": "2026-12-23",
-  "notas": "CanaryOS Lite 1.0.2",
+  "notas": "CanaryOS Lite 1.0.2: menu Inicio con clic derecho como Windows (Abrir, Abrir ubicacion de archivo, Compartir, Anclar/Desanclar y Quitar de la lista, y lo quitado no vuelve al actualizar) y Canary Navegador Linux 1.0.3 dentro del sistema: paridad con Windows 1.5.2 (WhatsApp Web, tiempo de uso solo activo, incognito en Ajustes, reloj hora de Canarias, favoritos plegables, YouTube sin tocar (ni red ni script, para que no se corte con error en el anuncio) y copiar texto sin ir atras) y actualizador propio arreglado (antes rechazaba todos los paquetes con «no trae un app.asar valido»).",
   "paquete_url": "https://github.com/Canary-OS/canary-lite-updates/releases/download/v1.0.2/canaryos-1.0.2.tar.gz",
-  "sha256": "2c7b53f410a99149bd3294b4b6f99cccb1717d49218d1ceb08439be643ee3e28",
-  "tamano": 2544846,
+  "sha256": "be9b1415db87a383e60f7499a83e4705308f58582ef9261da25bf9853e203439",
+  "tamano": 2511257,
   "reinicio": true,
   "postinst": "/usr/local/bin/canaryos-postinst-102"
 }
