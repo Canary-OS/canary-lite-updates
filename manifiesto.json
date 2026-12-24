@@ -1,1 +1,10 @@
-{"fecha":"2026-12-24","notas":"CanaryOS Lite 1.0.7: 1) El acceso Canary Web del escritorio ya abre la pagina de actualizaciones: el navegador Linux 1.0.7 dentro lee la URL que le pasa el acceso (antes abria en inicio y la URL se perdia) y, si ya esta abierto, la pagina entra como pestana nueva. 2) Badge «1» en Canary Update cuando hay una actualizacion esperando: el script canaryos-update-badge que faltaba ya existe y cambia el icono del panel, el escritorio y el menu Inicio; al actualizar se quita solo. Incluye todo lo de la 1.0.6.","paquete_url":"https://github.com/Canary-OS/canary-lite-updates/releases/download/v1.0.7/canaryos-1.0.7.tar.gz","postinst":"/usr/local/bin/canaryos-postinst-107","reinicio":true,"sha256":"3757ca7466051095eefe1915bee40f71fd634204ee2e2292ad7491182acf40cf","tamano":14794397,"version":"1.0.7"}
+{
+  "fecha": "2026-12-24",
+  "notas": "CanaryOS Lite 1.0.8: 1) Clic derecho en Inicio o en la barra: solo sale el menu oscuro de CanaryOS; ya no sale encima el menu claro de xfce4-panel (Lanzador, Propiedades, Mover, Eliminar, Panel). El clic izquierdo no se toca. 2) Navegador Linux 1.0.8 dentro: el menu de clic derecho sale justo donde pulsas y soltar el boton ya no abre una ventana de incognito sin querer. 3) Menu Inicio: foto de perfil del usuario enmarcada sobresaliendo arriba junto al nombre, estilo Windows 7; una sola foto sincronizada via AccountsService, al cambiarla cambia en el menu Inicio y en el inicio de sesion. 4) Boton de apagado del login en el centro de la fila inferior del cuadro, entre Cancelar e Iniciar sesion. 5) Logo de arranque Plymouth con las siete estrellas verdes en circulo de la bandera de Canarias, sin cambiar la bandera blanco/azul/amarillo. Incluye todo lo de la 1.0.7.",
+  "paquete_url": "https://github.com/Canary-OS/canary-lite-updates/releases/download/v1.0.8/canaryos-1.0.8.tar.gz",
+  "postinst": "/usr/local/bin/canaryos-postinst-108",
+  "reinicio": true,
+  "sha256": "a71b53c5f3022f566c7ab818a105c4bfb7472060d88139e1a58b8c01862d1824",
+  "tamano": 14893311,
+  "version": "1.0.8"
+}
