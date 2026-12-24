@@ -1,10 +1,1 @@
-{
-  "fecha": "2026-12-24",
-  "notas": "CanaryOS Lite 1.0.6: 1) Logos de Canary Tienda arreglados de raiz: en la 1.0.5 los iconos iban con permisos 770/660 y el usuario no podia leerlos (solo se veia GIMP); ahora carpeta 755 e iconos 644, y cada app muestra su logo original junto al nombre, como VLC con su cono. 2) Tres antivirus mas en la Tienda, gratuitos y de los repositorios oficiales de Debian: ClamTK (antivirus grafico ClamAV), RKHunter y Chkrootkit (anti-rootkit), con logo y boton Instalar/Abrir. Avast para Linux domestico ya no existe: solo queda Avast Business de pago para empresas. 3) Acceso Canary Web de fabrica en el escritorio, con icono del navegador, abre la web de actualizaciones en Canary Navegador y no se duplica al actualizar. Incluye todo lo de la 1.0.5.",
-  "paquete_url": "https://github.com/Canary-OS/canary-lite-updates/releases/download/v1.0.6/canaryos-1.0.6.tar.gz",
-  "postinst": "/usr/local/bin/canaryos-postinst-106",
-  "reinicio": true,
-  "sha256": "d6c8458b3e388a64c57b7595ca6249af75c07b9bb2620adbeb9a54896c08ea47",
-  "tamano": 14759613,
-  "version": "1.0.6"
-}
+{"fecha":"2026-12-24","notas":"CanaryOS Lite 1.0.7: 1) El acceso Canary Web del escritorio ya abre la pagina de actualizaciones: el navegador Linux 1.0.7 dentro lee la URL que le pasa el acceso (antes abria en inicio y la URL se perdia) y, si ya esta abierto, la pagina entra como pestana nueva. 2) Badge «1» en Canary Update cuando hay una actualizacion esperando: el script canaryos-update-badge que faltaba ya existe y cambia el icono del panel, el escritorio y el menu Inicio; al actualizar se quita solo. Incluye todo lo de la 1.0.6.","paquete_url":"https://github.com/Canary-OS/canary-lite-updates/releases/download/v1.0.7/canaryos-1.0.7.tar.gz","postinst":"/usr/local/bin/canaryos-postinst-107","reinicio":true,"sha256":"3757ca7466051095eefe1915bee40f71fd634204ee2e2292ad7491182acf40cf","tamano":14794397,"version":"1.0.7"}
