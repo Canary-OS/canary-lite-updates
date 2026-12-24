@@ -1,10 +1,10 @@
 {
   "fecha": "2026-12-24",
-  "notas": "CanaryOS Lite 1.1.1: la barra vuelve a su sitio (abajo, bloqueada, exactamente como estaba) y solo se mueve el boton del login. Boton de apagado propio como ventana overlay en el centro de la fila inferior del cuadro, entre Cancelar e Iniciar sesion, en el hueco a la izquierda de Iniciar sesion, con menu Apagar/Reiniciar/Suspender. El panel del greeter se oculta sin mover ninguna barra: la barra del escritorio no se toca. Incluye todo lo de la 1.1.0.",
-  "paquete_url": "https://github.com/Canary-OS/canary-lite-updates/releases/download/v1.1.1/canaryos-1.1.1.tar.gz",
-  "postinst": "/usr/local/bin/canaryos-postinst-111",
+  "notas": "CanaryOS Lite 1.1.2: login con el usuario ya puesto, solo Iniciar sesion sin Cancelar, y boton de apagado rojo circular a la izquierda de Iniciar sesion. Usuario visible en el greeter (greeter-hide-users=false, sin login manual), doble arranque (greeter-setup-script y servicio systemd), sin indicador de apagado arriba, registro en /var/log/canaryos-greeter-apagado.log y colocacion de respaldo segun la posicion del cuadro. Probado en QEMU con greeter real sin autologin y usuario preseleccionado: boton rojo a la izquierda de Iniciar sesion. La barra del escritorio no se toca. Incluye todo lo de la 1.1.1.",
+  "paquete_url": "https://github.com/Canary-OS/canary-lite-updates/releases/download/v1.1.2/canaryos-1.1.2.tar.gz",
+  "postinst": "/usr/local/bin/canaryos-postinst-112",
   "reinicio": true,
-  "sha256": "0be0970a2ddc207af60a57559a97c33210ac7774cac5d3baf31c7abfe6292294",
-  "tamano": 14870772,
-  "version": "1.1.1"
+  "sha256": "5c89c278aef9fd2787b48a2cfab0569ef94356ccb7ed9b7813aea6a6c919d10e",
+  "tamano": 14885153,
+  "version": "1.1.2"
 }
