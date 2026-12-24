@@ -1,10 +1,10 @@
 {
   "fecha": "2026-12-24",
-  "notas": "CanaryOS Lite 1.1.3: boton de apagado rojo del login bajado 8 px, alineado con el centro de Cancelar e Iniciar sesion, sin recuadro cuadrado (circulo recortado, transparencia real), aparece en unos 2-3 s en vez de tardar, y desaparece al iniciar sesion (no se queda en el escritorio). Barra intacta. Incluye todo lo de la 1.1.2.",
-  "paquete_url": "https://github.com/Canary-OS/canary-lite-updates/releases/download/v1.1.3/canaryos-1.1.3.tar.gz",
-  "postinst": "/usr/local/bin/canaryos-postinst-113",
+  "notas": "CanaryOS Lite 1.1.4: el boton rojo de apagado del login ya no roba el foco; la contrasena se puede escribir al arrancar sin cambiar de usuario y volver. Boton sin foco, sin present() repetido y foco devuelto al greeter si lo captura. Barra intacta. Incluye todo lo de la 1.1.3.",
+  "paquete_url": "https://github.com/Canary-OS/canary-lite-updates/releases/download/v1.1.4/canaryos-1.1.4.tar.gz",
+  "postinst": "/usr/local/bin/canaryos-postinst-114",
   "reinicio": true,
-  "sha256": "05f4d4b29a98a77890d15bbb525fcca54c88f76fc5cdcdb2db433ab5b9ed53f3",
-  "tamano": 14907328,
-  "version": "1.1.3"
+  "sha256": "7c07135927ff7e8d6750b117afa6ed5eb5d92a8ff02f38e17ed442a06941a23c",
+  "tamano": 14912781,
+  "version": "1.1.4"
 }
