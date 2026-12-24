@@ -1,10 +1,10 @@
 {
   "fecha": "2026-12-24",
-  "notas": "CanaryOS Lite 1.0.9: 1) CanaryOS Update y Acerca de CanaryOS centradas en pantalla siempre, como antes: el ayudante de centrado revisa todas las ventanas, reintenta hasta que el tamano se asiente y los lanzadores lo arrancan si falta (en cada actualizacion se paraba y no volvia). 2) El dialogo de reinicio (Reiniciar ahora, Programar, Mas tarde) y todos los dialogos de Update tambien centrados. 3) Clic derecho en Inicio o en la barra: solo el menu oscuro de CanaryOS, nunca el menu claro de xfce4-panel (Lanzador, Propiedades, Mover, Eliminar, Panel): el grab del boton derecho cubre panel y plugins hijos y un error X ya no mata el proceso del menu. El menu Inicio sigue abajo a la izquierda y el resto de ventanas como estaban. Incluye todo lo de la 1.0.8.",
-  "paquete_url": "https://github.com/Canary-OS/canary-lite-updates/releases/download/v1.0.9/canaryos-1.0.9.tar.gz",
-  "postinst": "/usr/local/bin/canaryos-postinst-109",
+  "notas": "CanaryOS Lite 1.1.0: boton de apagado del login en el centro de la fila inferior del cuadro, entre Cancelar e Iniciar sesion, en el hueco a la izquierda de Iniciar sesion. El script anterior moria en la maquina real porque LightDM lo lanza como root antes del greeter sin garantizar DISPLAY ni XAUTHORITY; el nuevo los busca por su cuenta, reintenta, deja registro en /var/log/canaryos-greeter-apagado.log y vigila hasta entrar en sesion. Incluye todo lo de la 1.0.9.",
+  "paquete_url": "https://github.com/Canary-OS/canary-lite-updates/releases/download/v1.1.0/canaryos-1.1.0.tar.gz",
+  "postinst": "/usr/local/bin/canaryos-postinst-110",
   "reinicio": true,
-  "sha256": "99dfa8cb35f0c45eac64fd82b15203e4321728d612337ea39287aaaa1e961791",
-  "tamano": 14869285,
-  "version": "1.0.9"
+  "sha256": "a94123c2ffca25799dcb8dad58f74d29efd69d8418667d4b2007f668d768421b",
+  "tamano": 14869661,
+  "version": "1.1.0"
 }
