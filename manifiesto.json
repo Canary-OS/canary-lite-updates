@@ -1,1 +1,10 @@
-{"fecha":"2026-12-23","notas":"CanaryOS Lite 1.0.3 de rescate: la 1.0.2 ya instalada llevaba dentro Canary Navegador Linux 1.0.1, asi que esta actualizacion mete el navegador Linux 1.0.3 dentro del sistema para que llegue por CanaryOS Update sin reinstalar. Trae todo lo de la 1.0.2 (menu Inicio con clic derecho como Windows y copiar texto sin ir atras) y el navegador 1.0.3 completo: YouTube sin tocar (ni red ni script, para que no se corte con error en el anuncio), actualizador propio arreglado, WhatsApp Web, tiempo de uso solo activo, incognito en Ajustes, reloj hora de Canarias y favoritos plegables.","paquete_url":"https://github.com/Canary-OS/canary-lite-updates/releases/download/v1.0.3/canaryos-1.0.3.tar.gz","postinst":"/usr/local/bin/canaryos-postinst-103","reinicio":true,"sha256":"76df6fd197f1cdeed773cc7cb347c6d2d7e8f4ba0726ed167b8e585b73b103ac","tamano":2511257,"version":"1.0.3"}
+{
+  "fecha": "2026-12-24",
+  "notas": "CanaryOS Lite 1.0.4 de rescate: trae Canary Navegador Linux 1.0.5 dentro del sistema. Arregla el bucle al instalar el navegador Linux 1.0.4: el binario siempre cargaba el navegador del sistema e ignoraba el paquete actualizado, y volvia a ofrecer la misma actualizacion. Con esta 1.0.4 el navegador ya carga el paquete actualizado mas nuevo al arrancar, asi que las siguientes actualizaciones propias del navegador funcionan sin bucle. Incluye todo lo de la 1.0.3.",
+  "paquete_url": "https://github.com/Canary-OS/canary-lite-updates/releases/download/v1.0.4/canaryos-1.0.4.tar.gz",
+  "postinst": "/usr/local/bin/canaryos-postinst-104",
+  "reinicio": true,
+  "sha256": "cd616367aa3a3e75e306ae1cbaad9cdb444b7209b51db0c762dbc8dda0e53cbd",
+  "tamano": 2518745,
+  "version": "1.0.4"
+}
