@@ -1,10 +1,10 @@
 {
   "fecha": "2026-12-24",
-  "notas": "CanaryOS Lite 1.0.4 de rescate: trae Canary Navegador Linux 1.0.5 dentro del sistema. Arregla el bucle al instalar el navegador Linux 1.0.4: el binario siempre cargaba el navegador del sistema e ignoraba el paquete actualizado, y volvia a ofrecer la misma actualizacion. Con esta 1.0.4 el navegador ya carga el paquete actualizado mas nuevo al arrancar, asi que las siguientes actualizaciones propias del navegador funcionan sin bucle. Incluye todo lo de la 1.0.3.",
-  "paquete_url": "https://github.com/Canary-OS/canary-lite-updates/releases/download/v1.0.4/canaryos-1.0.4.tar.gz",
-  "postinst": "/usr/local/bin/canaryos-postinst-104",
+  "notas": "CanaryOS Lite 1.0.5: 1) Iconos sin cuadraditos: fuente de emoji Noto Color Emoji incluida y Canary Navegador Linux 1.0.6 dentro con iconos SVG propios en Configuracion, reloj de Canarias y descargas. 2) Login: el boton rojo de apagado baja al centro de la fila inferior del cuadro, entre Cancelar e Iniciar sesion. 3) Canary Tienda: Canary Antivirus (ClamAV) en el catalogo para descargar/instalar, con estado claro y boton Abrir si ya esta instalado. 4) Canary Tienda: cada app con su logo original junto al nombre, como VLC con su cono. 5) Fondo Carnavales 2027 con el canario: en febrero se coloca solo, sin tocar la barra. 6) Fondos por estacion con el canario y cambio automatico por fecha: diciembre Navidad (se queda el fondo de ahora), enero Invierno, febrero Carnavales, primavera 20 mar, verano 21 jun, otono 22 sep. Incluye todo lo de la 1.0.4.",
+  "paquete_url": "https://github.com/Canary-OS/canary-lite-updates/releases/download/v1.0.5/canaryos-1.0.5.tar.gz",
+  "postinst": "/usr/local/bin/canaryos-postinst-105",
   "reinicio": true,
-  "sha256": "cd616367aa3a3e75e306ae1cbaad9cdb444b7209b51db0c762dbc8dda0e53cbd",
-  "tamano": 2518745,
-  "version": "1.0.4"
+  "sha256": "cecbb97835bb3806bbd0e4866a504651cdb5b1a989627b0464c0a30f9ee46433",
+  "tamano": 14713383,
+  "version": "1.0.5"
 }
