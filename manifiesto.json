@@ -1,10 +1,10 @@
 {
   "fecha": "2026-12-24",
-  "notas": "CanaryOS Lite 1.0.8: 1) Clic derecho en Inicio o en la barra: solo sale el menu oscuro de CanaryOS; ya no sale encima el menu claro de xfce4-panel (Lanzador, Propiedades, Mover, Eliminar, Panel). El clic izquierdo no se toca. 2) Navegador Linux 1.0.8 dentro: el menu de clic derecho sale justo donde pulsas y soltar el boton ya no abre una ventana de incognito sin querer. 3) Menu Inicio: foto de perfil del usuario enmarcada sobresaliendo arriba junto al nombre, estilo Windows 7; una sola foto sincronizada via AccountsService, al cambiarla cambia en el menu Inicio y en el inicio de sesion. 4) Boton de apagado del login en el centro de la fila inferior del cuadro, entre Cancelar e Iniciar sesion. 5) Logo de arranque Plymouth con las siete estrellas verdes en circulo de la bandera de Canarias, sin cambiar la bandera blanco/azul/amarillo. Incluye todo lo de la 1.0.7.",
-  "paquete_url": "https://github.com/Canary-OS/canary-lite-updates/releases/download/v1.0.8/canaryos-1.0.8.tar.gz",
-  "postinst": "/usr/local/bin/canaryos-postinst-108",
+  "notas": "CanaryOS Lite 1.0.9: 1) CanaryOS Update y Acerca de CanaryOS centradas en pantalla siempre, como antes: el ayudante de centrado revisa todas las ventanas, reintenta hasta que el tamano se asiente y los lanzadores lo arrancan si falta (en cada actualizacion se paraba y no volvia). 2) El dialogo de reinicio (Reiniciar ahora, Programar, Mas tarde) y todos los dialogos de Update tambien centrados. 3) Clic derecho en Inicio o en la barra: solo el menu oscuro de CanaryOS, nunca el menu claro de xfce4-panel (Lanzador, Propiedades, Mover, Eliminar, Panel): el grab del boton derecho cubre panel y plugins hijos y un error X ya no mata el proceso del menu. El menu Inicio sigue abajo a la izquierda y el resto de ventanas como estaban. Incluye todo lo de la 1.0.8.",
+  "paquete_url": "https://github.com/Canary-OS/canary-lite-updates/releases/download/v1.0.9/canaryos-1.0.9.tar.gz",
+  "postinst": "/usr/local/bin/canaryos-postinst-109",
   "reinicio": true,
-  "sha256": "a71b53c5f3022f566c7ab818a105c4bfb7472060d88139e1a58b8c01862d1824",
-  "tamano": 14893311,
-  "version": "1.0.8"
+  "sha256": "99dfa8cb35f0c45eac64fd82b15203e4321728d612337ea39287aaaa1e961791",
+  "tamano": 14869285,
+  "version": "1.0.9"
 }
