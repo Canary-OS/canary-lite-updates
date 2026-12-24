@@ -1,10 +1,10 @@
 {
   "fecha": "2026-12-24",
-  "notas": "CanaryOS Lite 1.0.5: 1) Iconos sin cuadraditos: fuente de emoji Noto Color Emoji incluida y Canary Navegador Linux 1.0.6 dentro con iconos SVG propios en Configuracion, reloj de Canarias y descargas. 2) Login: el boton rojo de apagado baja al centro de la fila inferior del cuadro, entre Cancelar e Iniciar sesion. 3) Canary Tienda: Canary Antivirus (ClamAV) en el catalogo para descargar/instalar, con estado claro y boton Abrir si ya esta instalado. 4) Canary Tienda: cada app con su logo original junto al nombre, como VLC con su cono. 5) Fondo Carnavales 2027 con el canario: en febrero se coloca solo, sin tocar la barra. 6) Fondos por estacion con el canario y cambio automatico por fecha: diciembre Navidad (se queda el fondo de ahora), enero Invierno, febrero Carnavales, primavera 20 mar, verano 21 jun, otono 22 sep. Incluye todo lo de la 1.0.4.",
-  "paquete_url": "https://github.com/Canary-OS/canary-lite-updates/releases/download/v1.0.5/canaryos-1.0.5.tar.gz",
-  "postinst": "/usr/local/bin/canaryos-postinst-105",
+  "notas": "CanaryOS Lite 1.0.6: 1) Logos de Canary Tienda arreglados de raiz: en la 1.0.5 los iconos iban con permisos 770/660 y el usuario no podia leerlos (solo se veia GIMP); ahora carpeta 755 e iconos 644, y cada app muestra su logo original junto al nombre, como VLC con su cono. 2) Tres antivirus mas en la Tienda, gratuitos y de los repositorios oficiales de Debian: ClamTK (antivirus grafico ClamAV), RKHunter y Chkrootkit (anti-rootkit), con logo y boton Instalar/Abrir. Avast para Linux domestico ya no existe: solo queda Avast Business de pago para empresas. 3) Acceso Canary Web de fabrica en el escritorio, con icono del navegador, abre la web de actualizaciones en Canary Navegador y no se duplica al actualizar. Incluye todo lo de la 1.0.5.",
+  "paquete_url": "https://github.com/Canary-OS/canary-lite-updates/releases/download/v1.0.6/canaryos-1.0.6.tar.gz",
+  "postinst": "/usr/local/bin/canaryos-postinst-106",
   "reinicio": true,
-  "sha256": "cecbb97835bb3806bbd0e4866a504651cdb5b1a989627b0464c0a30f9ee46433",
-  "tamano": 14713383,
-  "version": "1.0.5"
+  "sha256": "d6c8458b3e388a64c57b7595ca6249af75c07b9bb2620adbeb9a54896c08ea47",
+  "tamano": 14759613,
+  "version": "1.0.6"
 }
