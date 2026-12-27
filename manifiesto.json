@@ -1,10 +1,10 @@
 {
-  "fecha": "2026-12-24",
-  "notas": "CanaryOS Lite 1.1.5: Tienda con Spotify (repo oficial), Kodi y Jellyfin (repo oficial, se abre en el navegador en localhost:8096). Nueva app Canary Pelicula estilo Jellyfin: biblioteca de peliculas locales con portadas en rejilla, buscador, anadir carpeta y reproducir con Canary Reproductor; acceso en el escritorio. Barra intacta. Incluye todo lo de la 1.1.4.",
-  "paquete_url": "https://github.com/Canary-OS/canary-lite-updates/releases/download/v1.1.5/canaryos-1.1.5.tar.gz",
-  "postinst": "/usr/local/bin/canaryos-postinst-115",
+  "fecha": "2026-12-27",
+  "notas": "CanaryOS Lite 1.1.6: todo lo de CanaryOS Beta 0.1.0-beta.45 pasa a Lite por orden de Sergio (Tienda completa con Brasero y Engrampa e iconos originales, Speedtest oficial de Ookla, lanzadores seguros sin cartel no confiable, menu Inicio, barra Lite completa, ZRAM, red, antivirus con cuarentena y chat). Sin Diagnostico Login, que se queda solo en Beta. Canal Lite: actualiza desde canary-lite-updates. Incluye todo lo de la 1.1.5. Falta la prueba de Sergio en VM antes de publicar.",
+  "paquete_url": "https://github.com/Canary-OS/canary-lite-updates/releases/download/v1.1.6/canaryos-1.1.6.tar.gz",
+  "postinst": "/usr/local/bin/canaryos-postinst-116",
   "reinicio": true,
-  "sha256": "7336acfc74b2180be983103d8aef2f8537a2980bd3ed442fa2db515bf7221c18",
-  "tamano": 14982689,
-  "version": "1.1.5"
+  "sha256": "75078f2e31feca9a37ae9fcf0d21bf7dbdb12397553d002a6d4dd8f2c5c46154",
+  "tamano": 16872118,
+  "version": "1.1.6"
 }
