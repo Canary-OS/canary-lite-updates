@@ -1,0 +1,13 @@
+{
+  "canal": "lite",
+  "fecha": "2026-12-27",
+  "firma": "fqeUqhdt01mVfRnWvw/aVWNVsv54g8139XiSdcg39ExuT+nglUrtt7Y9ZSp9WqfMz0GW0J2uex5mMoKU/j1wCA==",
+  "firma_algoritmo": "ed25519",
+  "notas": "CanaryOS Lite 1.1.7: clave publica Ed25519 de Sergio horneada y firma de actualizaciones obligatoria desde esta version; restos beta del actualizador corregidos (comparacion de versiones Lite, canal lite al revertir y en el punto de restauracion); Canary Navegador Linux 1.1.0 dentro. Resto igual que Lite 1.1.6. Pendiente: firma de Sergio en su PC, prueba en VM y su OK antes de publicar.",
+  "paquete_url": "https://github.com/Canary-OS/canary-lite-updates/releases/download/v1.1.7/canaryos-lite-1.1.7.tar.gz",
+  "postinst": "/usr/local/bin/canaryos-postinst-116",
+  "reinicio": true,
+  "sha256": "3b7333c47caf931de652a451a7ca938fc4ed671c5836579fbcb2e33918c87e78",
+  "tamano": 16938732,
+  "version": "1.1.7"
+}
