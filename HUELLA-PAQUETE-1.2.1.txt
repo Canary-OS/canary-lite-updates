@@ -1,0 +1,4 @@
+CanaryOS Lite 1.2.1
+Archivo: canaryos-lite-1.2.1.tar.gz
+Tamano: 16964996 bytes
+SHA-256: 48398691987df3f8fd3ebf2aab389f6773856f9ece7b0a64a04b7a00d33c7103

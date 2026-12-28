@@ -1,0 +1,13 @@
+{
+  "canal": "lite",
+  "fecha": "2026-12-28",
+  "firma": "8Qzt9TOF+mcA+YJIMiikm/a8ZkqjHSHUc0BEyMplsGokJyzq3VBAnJSdaj2u8qEOOVdC/ZMKnhGOUsPgR37PAQ==",
+  "firma_algoritmo": "ed25519",
+  "notas": "CanaryOS Lite 1.2.1: Dispositivos e impresoras de verdad, Ayuda actualizada desde 0.8.4, Panel de control por categorias estilo Windows 7 y Este equipo claro estilo Explorador con carpetas y barras de espacio. Foto del menu Inicio sin mover. Pendiente maquetas aprobadas, firma de Sergio, prueba en VM desde 1.2.0 y su OK antes de publicar.",
+  "paquete_url": "https://github.com/Canary-OS/canary-lite-updates/releases/download/v1.2.1/canaryos-lite-1.2.1.tar.gz",
+  "postinst": "/usr/local/bin/canaryos-postinst-116",
+  "reinicio": true,
+  "sha256": "48398691987df3f8fd3ebf2aab389f6773856f9ece7b0a64a04b7a00d33c7103",
+  "tamano": 16964996,
+  "version": "1.2.1"
+}
