@@ -1,0 +1,2 @@
+f0ae6efe966b4760c1938c23a703bf1ac94f2dc5856e50dc09c0904ca789034f  canaryos-lite-1.2.0.tar.gz
+16977103 bytes
