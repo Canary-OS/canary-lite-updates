@@ -1,13 +1,13 @@
 {
   "canal": "lite",
   "fecha": "2026-12-29",
-  "firma": "QK5wiFzIxyxlLZXOnqxG50q/rc7i3X09NsvNXUQyp69y6+LxESoi8E9b3i87KAcspT/c/C8xf9zJwl3jCeeZCg==",
+  "firma": "rzX2kvxH/SXVMSfvWDJwUkCQQml+COrgSIuPVk49o6AobJFp3tiCA9XYuvy/41S6pKdjLxFgCXiWxEBnEJgCAw==",
   "firma_algoritmo": "ed25519",
-  "notas": "CanaryOS Lite 1.2.3: Canary Transit dentro del sistema con la misma cara que Android (mapa callejero, favorita, horario completo y aviso a la hora exacta) y Tienda arreglada: cada app con su boton Actualizar siempre visible y catalogo firmado. Pendiente firma de Sergio, prueba en VM/Dell y su OK antes de publicar.",
-  "paquete_url": "https://github.com/Canary-OS/canary-lite-updates/releases/download/v1.2.3/canaryos-lite-1.2.3.tar.gz",
+  "notas": "CanaryOS Lite 1.2.4: Tienda con botones dentro y Actualizar todas coherente; Canary Transit en Inicio/Escritorio con paridad Android (5 pestanas, buscador en vivo, horario tocable y aviso); impresoras de todas las marcas: WiFi/red IPP/AirPrint driverless (CUPS+Avahi) y respaldo ligero gutenprint/foomatic/escpr/brlaser/hplip; catalogo firmado por Sergio (12 apps, Transit 1.0.1) dentro del paquete. Pendiente OK previa, firma manifiesto de Sergio y prueba Dell.",
+  "paquete_url": "https://github.com/Canary-OS/canary-lite-updates/releases/download/v1.2.4/canaryos-lite-1.2.4.tar.gz",
   "postinst": "/usr/local/bin/canaryos-postinst-116",
   "reinicio": true,
-  "sha256": "4e167fadc96d454e05eb2611b1cbd40215e14595541759d5f4d11a26df1361d6",
-  "tamano": 18671924,
-  "version": "1.2.3"
+  "sha256": "be34b0de9859960b0a337d7bd3f48dbedf7f09d2b5eebc2fb85ffe6e7989a953",
+  "tamano": 18638416,
+  "version": "1.2.4"
 }

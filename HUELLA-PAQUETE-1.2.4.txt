@@ -1,0 +1,5 @@
+canaryos-lite-1.2.4.tar.gz
+SHA-256 be34b0de9859960b0a337d7bd3f48dbedf7f09d2b5eebc2fb85ffe6e7989a953
+Tamaño 18638416 bytes
+Catalogo firmado dentro: 12 apps, Canary Transit 1.0.1, firma Ed25519 verificada contra la clave publica.
+Sin publicar: falta OK previa, firma del manifiesto de Sergio y prueba en Dell.
