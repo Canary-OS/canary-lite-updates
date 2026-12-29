@@ -115,10 +115,10 @@
       "id": "canary-navegador",
       "nombre": "Canary Navegador",
       "paquete_local": "canary-navegador-actualizacion.tar.gz",
-      "sha256": "4b2080f844c6cc72dce106c09dea2c2c0ba58d18c927ad779d4bc9509017efe6",
+      "sha256": "8639db07aa402ea65efa5af9cf091a2726d9a474a94a69d095b34ca1853d8c3a",
       "tamano": 4012,
-      "url": "https://github.com/Canary-OS/canary-lite-updates/releases/download/canary-navegador-1.0.8/canary-navegador-actualizacion.tar.gz",
-      "version": "1.0.8"
+      "url": "https://github.com/Canary-OS/canary-lite-updates/releases/download/canary-navegador-1.1.0/canary-navegador-actualizacion.tar.gz",
+      "version": "1.1.0"
     },
     {
       "archivos": [
@@ -527,10 +527,243 @@
       "tamano": 6211,
       "url": "https://github.com/Canary-OS/canary-lite-updates/releases/download/canaryos-tareas-1.0.0/canaryos-tareas-actualizacion.tar.gz",
       "version": "1.0.0"
+    },
+    {
+      "archivos": [
+        {
+          "destino": "/usr/local/bin/canary-control-menores",
+          "en_paquete": "canary-control-menores-actualizacion/canary-control-menores",
+          "modo": 493,
+          "sha256": "6bd65f29ed3a93a8c742e52eec424f50ccfebde9a32b5bea16e5c3c6c544e8a5"
+        },
+        {
+          "destino": "/usr/share/applications/canary-control-menores.desktop",
+          "en_paquete": "canary-control-menores-actualizacion/canary-control-menores.desktop",
+          "modo": 420,
+          "sha256": "35a647110a1ac105b7cf67bc2110ce9b85bcd54be02e0aa09c5d705f360480a4"
+        },
+        {
+          "destino": "/usr/share/canaryos/tienda-iconos/canary-control-menores.png",
+          "en_paquete": "canary-control-menores-actualizacion/canary-control-menores.png",
+          "modo": 420,
+          "sha256": "1a08ba79b916771b6299556f830f929bfcd46c549fac5ee7dd95907300d8f876"
+        }
+      ],
+      "descripcion": "Descargable, no impuesto: PIN de adulto, horario permitido, limite diario y apps que se cierran fuera de horario. Nunca cierra la sesion.",
+      "id": "canary-control-menores",
+      "nombre": "Canary Control de menores",
+      "paquete_local": "canary-control-menores-actualizacion.tar.gz",
+      "sha256": "8b4bc87717fc925c2231576d58d4ef063217f8c0cd486548c057bc0c701055bd",
+      "tamano": 6477,
+      "url": "https://github.com/Canary-OS/canary-lite-updates/releases/download/canary-control-menores-0.1.0/canary-control-menores-actualizacion.tar.gz",
+      "version": "0.1.0"
+    },
+    {
+      "archivos": [
+        {
+          "destino": "/usr/local/bin/canary-whatsapp-web",
+          "en_paquete": "canary-whatsapp-web-actualizacion/canary-whatsapp-web",
+          "modo": 493,
+          "sha256": "0fefaaab5f809b09b33ec6e9fa277d1059a2590eb2fbc07377227f89dd15a728"
+        },
+        {
+          "destino": "/usr/share/applications/canary-whatsapp-web.desktop",
+          "en_paquete": "canary-whatsapp-web-actualizacion/canary-whatsapp-web.desktop",
+          "modo": 420,
+          "sha256": "97e99df17801594e4b8e4615c98aa66fab3c1d32ed08c6300e3d117b938a0863"
+        },
+        {
+          "destino": "/usr/share/canaryos/tienda-iconos/canary-whatsapp-web.png",
+          "en_paquete": "canary-whatsapp-web-actualizacion/canary-whatsapp-web.png",
+          "modo": 420,
+          "sha256": "f87c92980babd4c3e2bc05737ebd366a0999fb43bf9832d894aa73c29f5b159b"
+        },
+        {
+          "destino": "/opt/canary-whatsapp/CanaryWhatsApp",
+          "en_paquete": "canary-whatsapp-web-actualizacion/opt/canary-whatsapp/CanaryWhatsApp",
+          "modo": 493,
+          "sha256": "fe0133df5417bdc233aaa012e8fe7bceee25859e4f4552e27981892942be0bab"
+        },
+        {
+          "destino": "/opt/canary-whatsapp/LICENSE",
+          "en_paquete": "canary-whatsapp-web-actualizacion/opt/canary-whatsapp/LICENSE",
+          "modo": 420,
+          "sha256": "5154e165bd6c2cc0cfbcd8916498c7abab0497923bafcd5cb07673fe8480087d"
+        },
+        {
+          "destino": "/opt/canary-whatsapp/LICENSES.chromium.html",
+          "en_paquete": "canary-whatsapp-web-actualizacion/opt/canary-whatsapp/LICENSES.chromium.html",
+          "modo": 420,
+          "sha256": "5d67aba37acc9e0e0a88546d940ed23f29ea3441aac7dd06dcc08a1b1c93b0a9"
+        },
+        {
+          "destino": "/opt/canary-whatsapp/chrome-sandbox",
+          "en_paquete": "canary-whatsapp-web-actualizacion/opt/canary-whatsapp/chrome-sandbox",
+          "modo": 493,
+          "sha256": "f839cf63109b54ddbbaaf79ec825aff891c374e6b1f5531173502a150a8eebaf"
+        },
+        {
+          "destino": "/opt/canary-whatsapp/chrome_100_percent.pak",
+          "en_paquete": "canary-whatsapp-web-actualizacion/opt/canary-whatsapp/chrome_100_percent.pak",
+          "modo": 420,
+          "sha256": "06828af42cf9909285966c7847ff6d0f6fe9ff0ee033f117f9fb8fbe5eafa54c"
+        },
+        {
+          "destino": "/opt/canary-whatsapp/chrome_200_percent.pak",
+          "en_paquete": "canary-whatsapp-web-actualizacion/opt/canary-whatsapp/chrome_200_percent.pak",
+          "modo": 420,
+          "sha256": "690421de9588596ccd2a12eb12c73710ed9fbc17b89717a90f8c9ce8ff8ae059"
+        },
+        {
+          "destino": "/opt/canary-whatsapp/chrome_crashpad_handler",
+          "en_paquete": "canary-whatsapp-web-actualizacion/opt/canary-whatsapp/chrome_crashpad_handler",
+          "modo": 493,
+          "sha256": "bdb106dad9d5a00b49fc70a637f5369c0abf5d8ab81a1443634b22026b22b3c8"
+        },
+        {
+          "destino": "/opt/canary-whatsapp/icudtl.dat",
+          "en_paquete": "canary-whatsapp-web-actualizacion/opt/canary-whatsapp/icudtl.dat",
+          "modo": 420,
+          "sha256": "a9f6072e858ea29cb66501847856d403c862f23d03cac2656d1e0fa2865fdc7b"
+        },
+        {
+          "destino": "/opt/canary-whatsapp/libEGL.so",
+          "en_paquete": "canary-whatsapp-web-actualizacion/opt/canary-whatsapp/libEGL.so",
+          "modo": 493,
+          "sha256": "a23f218647f1c8bbbf0bb1836b9ab2bf0b2ff6e638418e62f8636afb0428cb34"
+        },
+        {
+          "destino": "/opt/canary-whatsapp/libGLESv2.so",
+          "en_paquete": "canary-whatsapp-web-actualizacion/opt/canary-whatsapp/libGLESv2.so",
+          "modo": 493,
+          "sha256": "6308ac63f0839420e88b103e626626ffc7be0284521ab5fcf8f170e473dffc6d"
+        },
+        {
+          "destino": "/opt/canary-whatsapp/libffmpeg.so",
+          "en_paquete": "canary-whatsapp-web-actualizacion/opt/canary-whatsapp/libffmpeg.so",
+          "modo": 493,
+          "sha256": "cd8be3f96870d510978197e1a3bd607472d10ba35d8fdfa0e2e0ed7194feae57"
+        },
+        {
+          "destino": "/opt/canary-whatsapp/libvk_swiftshader.so",
+          "en_paquete": "canary-whatsapp-web-actualizacion/opt/canary-whatsapp/libvk_swiftshader.so",
+          "modo": 493,
+          "sha256": "32adeccb40e03f158db2f4f5e9296262f47e5e602dbede30fc9485a668411f18"
+        },
+        {
+          "destino": "/opt/canary-whatsapp/libvulkan.so.1",
+          "en_paquete": "canary-whatsapp-web-actualizacion/opt/canary-whatsapp/libvulkan.so.1",
+          "modo": 493,
+          "sha256": "26018c23a7a33528501abb81513fa88e701b5603d7c6b2ca105b39eb3a29bc74"
+        },
+        {
+          "destino": "/opt/canary-whatsapp/locales/en-GB.pak",
+          "en_paquete": "canary-whatsapp-web-actualizacion/opt/canary-whatsapp/locales/en-GB.pak",
+          "modo": 420,
+          "sha256": "aefb1c0eddb390ad40349bf789b2048404a2c87c4cc4e72d955f4aa01a3c0500"
+        },
+        {
+          "destino": "/opt/canary-whatsapp/locales/en-US.pak",
+          "en_paquete": "canary-whatsapp-web-actualizacion/opt/canary-whatsapp/locales/en-US.pak",
+          "modo": 420,
+          "sha256": "aeb2af17652d89c4352c0a8e2e0ec23fb69b8c5819544a8e45b566f3adcb530b"
+        },
+        {
+          "destino": "/opt/canary-whatsapp/locales/es.pak",
+          "en_paquete": "canary-whatsapp-web-actualizacion/opt/canary-whatsapp/locales/es.pak",
+          "modo": 420,
+          "sha256": "791a114049f99c5f694f5934a6758bb09fff2b5481574735b63ea1a6603964e4"
+        },
+        {
+          "destino": "/opt/canary-whatsapp/resources/app/main.js",
+          "en_paquete": "canary-whatsapp-web-actualizacion/opt/canary-whatsapp/resources/app/main.js",
+          "modo": 420,
+          "sha256": "ea1f0b52aaedf210964f371762e6f8cea6093fa5ace88919c3981fda1c660459"
+        },
+        {
+          "destino": "/opt/canary-whatsapp/resources/app/package.json",
+          "en_paquete": "canary-whatsapp-web-actualizacion/opt/canary-whatsapp/resources/app/package.json",
+          "modo": 420,
+          "sha256": "2e2fa81f5401ffcf787482730dd50fc6909b30f50cd3cf0bb6c73ea1ec1edac4"
+        },
+        {
+          "destino": "/opt/canary-whatsapp/resources.pak",
+          "en_paquete": "canary-whatsapp-web-actualizacion/opt/canary-whatsapp/resources.pak",
+          "modo": 420,
+          "sha256": "db2d49fbb221914df07776662b83a46f56a9fc86e6a5f74fea1bc637d044e8b0"
+        },
+        {
+          "destino": "/opt/canary-whatsapp/snapshot_blob.bin",
+          "en_paquete": "canary-whatsapp-web-actualizacion/opt/canary-whatsapp/snapshot_blob.bin",
+          "modo": 420,
+          "sha256": "11af87375bad52a6bde5df59fd493a45bd8c43f1aef65c9bc33c74630aa7f0c6"
+        },
+        {
+          "destino": "/opt/canary-whatsapp/v8_context_snapshot.bin",
+          "en_paquete": "canary-whatsapp-web-actualizacion/opt/canary-whatsapp/v8_context_snapshot.bin",
+          "modo": 420,
+          "sha256": "454a4552ed60b535ec6d9d46f2b7e867b310f94ee10faff8c63ac62bb8ce4de6"
+        },
+        {
+          "destino": "/opt/canary-whatsapp/version",
+          "en_paquete": "canary-whatsapp-web-actualizacion/opt/canary-whatsapp/version",
+          "modo": 420,
+          "sha256": "8970b79eecfa43c3efd51a8403359a513fb7b621707b964046e3c9e8e0226157"
+        },
+        {
+          "destino": "/opt/canary-whatsapp/vk_swiftshader_icd.json",
+          "en_paquete": "canary-whatsapp-web-actualizacion/opt/canary-whatsapp/vk_swiftshader_icd.json",
+          "modo": 420,
+          "sha256": "c9eef28b6b984fec220ef0abfecc40b502d46946706e47bfe97707027cb818bd"
+        }
+      ],
+      "descripcion": "WhatsApp en ventana propia, sin pasar por Canary Navegador; se descarga de aqui, no viene integrado. No es la app oficial de Meta (no existe para Linux).",
+      "id": "canary-whatsapp-web",
+      "nombre": "WhatsApp",
+      "sha256": "011c76b1fc73f142ed2bb718b001567b2751cd20271d1c96bce94bbd98401a16",
+      "tamano": 99952349,
+      "url": "https://github.com/Canary-OS/canary-lite-updates/releases/download/canary-whatsapp-web-0.2.0/canary-whatsapp-web-actualizacion.tar.gz",
+      "version": "0.2.0"
+    },
+    {
+      "archivos": [
+        {
+          "destino": "/usr/local/bin/canary-filtro-web",
+          "en_paquete": "canary-filtro-web-actualizacion/canary-filtro-web",
+          "modo": 493,
+          "sha256": "17ba6f7f29af6e3589d9b6ddd7eb573820b82c5ab49907c31e32f40d2f7ed1a7"
+        },
+        {
+          "destino": "/usr/local/bin/canary-filtro-web-apply",
+          "en_paquete": "canary-filtro-web-actualizacion/canary-filtro-web-apply",
+          "modo": 493,
+          "sha256": "fca6f74427f62c1738360d08d997e436dc79c1f90e0605576f45fe9a21e41373"
+        },
+        {
+          "destino": "/usr/share/applications/canary-filtro-web.desktop",
+          "en_paquete": "canary-filtro-web-actualizacion/canary-filtro-web.desktop",
+          "modo": 420,
+          "sha256": "f2ee43103dcb422680b7c0fd2d6ac6692918fb12100761339f99b9325a7d8c53"
+        },
+        {
+          "destino": "/usr/share/canaryos/tienda-iconos/canary-filtro-web.png",
+          "en_paquete": "canary-filtro-web-actualizacion/canary-filtro-web.png",
+          "modo": 420,
+          "sha256": "db7baacd60c0fec3f308dbc79ee385fd052d288f504e9d79d5b868ab81b393b3"
+        }
+      ],
+      "descripcion": "Bloquea paginas para adultos en todo el equipo (DNS familiar de Cloudflare; tambien malware y phishing, y fuerza la busqueda segura en buscadores publicos). Puedes anadir dominios manuales con PIN (ese dominio y su www). Se descarga, no viene impuesto.",
+      "id": "canary-filtro-web",
+      "nombre": "Canary Filtro Web",
+      "paquete_local": "canary-filtro-web-actualizacion.tar.gz",
+      "sha256": "16dcc86160e89021735720887aee4a8c70947134cbb7c8a27f2460239f372114",
+      "tamano": 13229,
+      "url": "https://github.com/Canary-OS/canary-lite-updates/releases/download/canary-filtro-web-0.1.0/canary-filtro-web-actualizacion.tar.gz",
+      "version": "0.1.0"
     }
   ],
   "canal": "lite",
-  "descripcion": "Catalogo de apps propias de CanaryOS Lite. En linea vive en GitHub (canary-lite-updates/main/catalogo-apps.json) y los paquetes en Releases de ese repo, canal propio de cada app sin mezclar con el manifiesto del SO. Esta copia local viaja en el sistema como reserva sin internet; huella comprobada igual.",
-  "firma": "oaZCdQidGJO+1NqLhBAEy+6//QrjpxT7vkXFVoNkJrTCxuC7ZLO1Gp/3r8JRqN/K5m08agRsrMBLsECN55pcCw==",
+  "descripcion": "Catalogo de apps propias de CanaryOS Lite (15 apps, con Canary Transit, Control de menores, WhatsApp y Canary Filtro Web descargables).",
+  "firma": "mqF0TAdwSHvRuxhtuftXwefHQtqVa4y2FQjbUyC2wGwO3bxu9nB8ScKp48ytDzg9ItVc31L14rH+rtxJbb8CAw==",
   "firma_algoritmo": "ed25519"
 }
