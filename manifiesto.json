@@ -1,13 +1,13 @@
 {
   "canal": "lite",
   "fecha": "2026-12-29",
-  "firma": "rzX2kvxH/SXVMSfvWDJwUkCQQml+COrgSIuPVk49o6AobJFp3tiCA9XYuvy/41S6pKdjLxFgCXiWxEBnEJgCAw==",
+  "firma": "z8z42jElhPLNYi6wED8hkvvnsmIIDV0hmVYyWWO5M5CaU9orLuux6Mb/0nP3lTHXLcbHOs1d3bkJ8L/z5loDCg==",
   "firma_algoritmo": "ed25519",
-  "notas": "CanaryOS Lite 1.2.4: Tienda con botones dentro y Actualizar todas coherente; Canary Transit en Inicio/Escritorio con paridad Android (5 pestanas, buscador en vivo, horario tocable y aviso); impresoras de todas las marcas: WiFi/red IPP/AirPrint driverless (CUPS+Avahi) y respaldo ligero gutenprint/foomatic/escpr/brlaser/hplip; catalogo firmado por Sergio (12 apps, Transit 1.0.1) dentro del paquete. Pendiente OK previa, firma manifiesto de Sergio y prueba Dell.",
-  "paquete_url": "https://github.com/Canary-OS/canary-lite-updates/releases/download/v1.2.4/canaryos-lite-1.2.4.tar.gz",
+  "notas": "CanaryOS Lite 1.2.5: Canary Transit con horario completo y datos GTFS que se actualizan solos cada 7 dias (la 360 de las 16:11), boton de ubicacion; LibreOffice abre documentos; impresoras WiFi de todas las marcas visibles (avahi-utils, IPP/LPD, brlaser real); Escritorio sin Speedtest duplicado ni lanzador brlaser roto. Catalogo ya firmado por Sergio (12 apps, Transit 1.0.1) dentro del paquete: solo falta esta firma del manifiesto. Sin publicar hasta su OK y prueba en la Dell.",
+  "paquete_url": "https://github.com/Canary-OS/canary-lite-updates/releases/download/v1.2.5/canaryos-lite-1.2.5.tar.gz",
   "postinst": "/usr/local/bin/canaryos-postinst-116",
   "reinicio": true,
-  "sha256": "be34b0de9859960b0a337d7bd3f48dbedf7f09d2b5eebc2fb85ffe6e7989a953",
-  "tamano": 18638416,
-  "version": "1.2.4"
+  "sha256": "413fc0eab65ec1524aa8c7c519d1d99e19446de96040c64b3ef80226a6e509d7",
+  "tamano": 18625793,
+  "version": "1.2.5"
 }
