@@ -180,7 +180,7 @@
           "destino": "/usr/local/bin/canary-transit",
           "en_paquete": "canary-transit-actualizacion/usr/local/bin/canary-transit",
           "modo": 493,
-          "sha256": "150eb86f7a555dc54e279d518e371584c7649e94f2d87b79175a37f9b16e802d"
+          "sha256": "758b73a6da6f86cf7a274e2ab496b64489dd9710e067e1740440149f2923b6ca"
         },
         {
           "destino": "/usr/share/canary-transit/canary_transit/__init__.py",
@@ -282,7 +282,7 @@
           "destino": "/usr/share/canary-transit/canary_transit/search.py",
           "en_paquete": "canary-transit-actualizacion/usr/share/canary-transit/canary_transit/search.py",
           "modo": 420,
-          "sha256": "47704da6e413615200b0fc3eb79ce7802b9d194ccae3e2c0ed4e9ba2e47e6feb"
+          "sha256": "38b307edb9e907b7b11a5420d4beec5802d5cb12aa0ee6cd9ff7f544feb5fd8f"
         },
         {
           "destino": "/usr/share/canary-transit/canary_transit/ubicacion.py",
@@ -390,7 +390,7 @@
           "destino": "/usr/share/canary-transit/canary_transit/__pycache__/search.cpython-312.pyc",
           "en_paquete": "canary-transit-actualizacion/usr/share/canary-transit/canary_transit/__pycache__/search.cpython-312.pyc",
           "modo": 420,
-          "sha256": "4aec089f844e87cbcc0c1c8c78be2a56b85f3e876151f87b3e82bcb9ebd6fb6f"
+          "sha256": "1bdaf91177a0f48855a8a61e275a709d0551e05ae30ecc3fe42007c432a573d9"
         },
         {
           "destino": "/usr/share/canary-transit/canary_transit/__pycache__/ubicacion.cpython-312.pyc",
@@ -421,10 +421,10 @@
       "id": "canary-transit",
       "nombre": "Canary Transit",
       "paquete_local": "canary-transit-actualizacion.tar.gz",
-      "sha256": "5148349e1eb83f249950da3d9370f76bcd10430bdf3a14caafedcc521079bdaf",
-      "tamano": 806792,
-      "url": "https://github.com/Canary-OS/canary-lite-updates/releases/download/canary-transit-1.0.0/canary-transit-actualizacion.tar.gz",
-      "version": "1.0.0"
+      "sha256": "23fd89b0fd3585049e1a4e67e4c87a767eebb8193c44cfc21b4b97a2278ea4d6",
+      "tamano": 810496,
+      "url": "https://github.com/Canary-OS/canary-lite-updates/releases/download/canary-transit-1.0.1/canary-transit-actualizacion.tar.gz",
+      "version": "1.0.1"
     },
     {
       "archivos": [
@@ -531,6 +531,6 @@
   ],
   "canal": "lite",
   "descripcion": "Catalogo de apps propias de CanaryOS Lite. En linea vive en GitHub (canary-lite-updates/main/catalogo-apps.json) y los paquetes en Releases de ese repo, canal propio de cada app sin mezclar con el manifiesto del SO. Esta copia local viaja en el sistema como reserva sin internet; huella comprobada igual.",
-  "firma": "faBbfY7IGzQgqyW+PRMhJAm87wcIWhayY6o14ycgh9eGSRhjXBudiPDDtkudiJG0wYiX2pW+4ykQNWD0YwQsAQ==",
+  "firma": "oaZCdQidGJO+1NqLhBAEy+6//QrjpxT7vkXFVoNkJrTCxuC7ZLO1Gp/3r8JRqN/K5m08agRsrMBLsECN55pcCw==",
   "firma_algoritmo": "ed25519"
 }
