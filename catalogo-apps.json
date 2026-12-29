@@ -534,7 +534,7 @@
           "destino": "/usr/local/bin/canary-control-menores",
           "en_paquete": "canary-control-menores-actualizacion/canary-control-menores",
           "modo": 493,
-          "sha256": "6bd65f29ed3a93a8c742e52eec424f50ccfebde9a32b5bea16e5c3c6c544e8a5"
+          "sha256": "bb4854ff2705448d3d7820fc5df7caea360c39fb0e9c486ae1761b09f4f4c06f"
         },
         {
           "destino": "/usr/share/applications/canary-control-menores.desktop",
@@ -546,17 +546,17 @@
           "destino": "/usr/share/canaryos/tienda-iconos/canary-control-menores.png",
           "en_paquete": "canary-control-menores-actualizacion/canary-control-menores.png",
           "modo": 420,
-          "sha256": "1a08ba79b916771b6299556f830f929bfcd46c549fac5ee7dd95907300d8f876"
+          "sha256": "238f97ad0f2201bdde6b6de39af15bdbaba6c52fef1b8d6f5682e7ccbd69f6c0"
         }
       ],
       "descripcion": "Descargable, no impuesto: PIN de adulto, horario permitido, limite diario y apps que se cierran fuera de horario. Nunca cierra la sesion.",
       "id": "canary-control-menores",
       "nombre": "Canary Control de menores",
       "paquete_local": "canary-control-menores-actualizacion.tar.gz",
-      "sha256": "8b4bc87717fc925c2231576d58d4ef063217f8c0cd486548c057bc0c701055bd",
-      "tamano": 6477,
-      "url": "https://github.com/Canary-OS/canary-lite-updates/releases/download/canary-control-menores-0.1.0/canary-control-menores-actualizacion.tar.gz",
-      "version": "0.1.0"
+      "sha256": "f9c9e1649f2823109dfdd3eee5ee82eaa9c764d16ef66ba1d9d2f9a1ba8f2885",
+      "tamano": 91645,
+      "url": "https://github.com/Canary-OS/canary-lite-updates/releases/download/canary-control-menores-0.1.1/canary-control-menores-actualizacion.tar.gz",
+      "version": "0.1.1"
     },
     {
       "archivos": [
@@ -731,13 +731,13 @@
           "destino": "/usr/local/bin/canary-filtro-web",
           "en_paquete": "canary-filtro-web-actualizacion/canary-filtro-web",
           "modo": 493,
-          "sha256": "17ba6f7f29af6e3589d9b6ddd7eb573820b82c5ab49907c31e32f40d2f7ed1a7"
+          "sha256": "46334205ef90b5dcb79181a8875389d84d39c6f040c8aecd185f59f6ebe69300"
         },
         {
           "destino": "/usr/local/bin/canary-filtro-web-apply",
           "en_paquete": "canary-filtro-web-actualizacion/canary-filtro-web-apply",
           "modo": 493,
-          "sha256": "fca6f74427f62c1738360d08d997e436dc79c1f90e0605576f45fe9a21e41373"
+          "sha256": "a76b62d61eb7808eccfab4df0bfc013967c4e51474c4a4e29d11d5502d00c33b"
         },
         {
           "destino": "/usr/share/applications/canary-filtro-web.desktop",
@@ -749,21 +749,21 @@
           "destino": "/usr/share/canaryos/tienda-iconos/canary-filtro-web.png",
           "en_paquete": "canary-filtro-web-actualizacion/canary-filtro-web.png",
           "modo": 420,
-          "sha256": "db7baacd60c0fec3f308dbc79ee385fd052d288f504e9d79d5b868ab81b393b3"
+          "sha256": "76c16cf3255f173048b8d608c0bd36b2ede2e9e846f7cb420258f3ba5631a5d6"
         }
       ],
       "descripcion": "Bloquea paginas para adultos en todo el equipo (DNS familiar de Cloudflare; tambien malware y phishing, y fuerza la busqueda segura en buscadores publicos). Puedes anadir dominios manuales con PIN (ese dominio y su www). Se descarga, no viene impuesto.",
       "id": "canary-filtro-web",
       "nombre": "Canary Filtro Web",
       "paquete_local": "canary-filtro-web-actualizacion.tar.gz",
-      "sha256": "16dcc86160e89021735720887aee4a8c70947134cbb7c8a27f2460239f372114",
-      "tamano": 13229,
-      "url": "https://github.com/Canary-OS/canary-lite-updates/releases/download/canary-filtro-web-0.1.0/canary-filtro-web-actualizacion.tar.gz",
-      "version": "0.1.0"
+      "sha256": "0e109c72e398bbebcc02f16de1f37c98195e421670202ac68134bc8ea72dcb87",
+      "tamano": 107924,
+      "url": "https://github.com/Canary-OS/canary-lite-updates/releases/download/canary-filtro-web-0.1.1/canary-filtro-web-actualizacion.tar.gz",
+      "version": "0.1.1"
     }
   ],
   "canal": "lite",
   "descripcion": "Catalogo de apps propias de CanaryOS Lite (15 apps, con Canary Transit, Control de menores, WhatsApp y Canary Filtro Web descargables).",
-  "firma": "mqF0TAdwSHvRuxhtuftXwefHQtqVa4y2FQjbUyC2wGwO3bxu9nB8ScKp48ytDzg9ItVc31L14rH+rtxJbb8CAw==",
+  "firma": "U2dtwrrIoqmGYHzA5iiogkZePF11y9BHRy4WBMDfbRnyGKL3Yvu8mY+VnRY4mGbcknjOQFlt8zGkLnp8330cBA==",
   "firma_algoritmo": "ed25519"
 }
