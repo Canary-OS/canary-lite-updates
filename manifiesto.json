@@ -1,13 +1,13 @@
 {
   "canal": "lite",
-  "fecha": "2026-12-28",
-  "firma": "8Qzt9TOF+mcA+YJIMiikm/a8ZkqjHSHUc0BEyMplsGokJyzq3VBAnJSdaj2u8qEOOVdC/ZMKnhGOUsPgR37PAQ==",
+  "fecha": "2026-12-29",
+  "firma": "jgctm9OOjE2Uf74vEWppujhvlIGQi1iIK9LDUJ65xcLv9Q02SnPhum0F2REA2JT1G3IHzFam+a/+d+9YiypSDQ==",
   "firma_algoritmo": "ed25519",
-  "notas": "CanaryOS Lite 1.2.1: Dispositivos e impresoras de verdad, Ayuda actualizada desde 0.8.4, Panel de control por categorias estilo Windows 7 y Este equipo claro estilo Explorador con carpetas y barras de espacio. Foto del menu Inicio sin mover. Pendiente maquetas aprobadas, firma de Sergio, prueba en VM desde 1.2.0 y su OK antes de publicar.",
-  "paquete_url": "https://github.com/Canary-OS/canary-lite-updates/releases/download/v1.2.1/canaryos-lite-1.2.1.tar.gz",
+  "notas": "CanaryOS Lite 1.2.2: la barra de abajo con el boton de Inicio ya no desaparece; un vigilante la comprueba cada 10 segundos y la devuelve sola si se cae o queda anclada a otro monitor. Aspecto sin cambios. Pendiente firma de Sergio, prueba en maquina real y su OK antes de publicar.",
+  "paquete_url": "https://github.com/Canary-OS/canary-lite-updates/releases/download/v1.2.2/canaryos-lite-1.2.2.tar.gz",
   "postinst": "/usr/local/bin/canaryos-postinst-116",
   "reinicio": true,
-  "sha256": "48398691987df3f8fd3ebf2aab389f6773856f9ece7b0a64a04b7a00d33c7103",
-  "tamano": 16964996,
-  "version": "1.2.1"
+  "sha256": "620d6fe0cee089a9a14b93eb1b221c27b8935c4aae79f2e9e44c2b43d8a8e61f",
+  "tamano": 16966985,
+  "version": "1.2.2"
 }
