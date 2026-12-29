@@ -1,13 +1,13 @@
 {
   "canal": "lite",
   "fecha": "2026-12-29",
-  "firma": "jgctm9OOjE2Uf74vEWppujhvlIGQi1iIK9LDUJ65xcLv9Q02SnPhum0F2REA2JT1G3IHzFam+a/+d+9YiypSDQ==",
+  "firma": "QK5wiFzIxyxlLZXOnqxG50q/rc7i3X09NsvNXUQyp69y6+LxESoi8E9b3i87KAcspT/c/C8xf9zJwl3jCeeZCg==",
   "firma_algoritmo": "ed25519",
-  "notas": "CanaryOS Lite 1.2.2: la barra de abajo con el boton de Inicio ya no desaparece; un vigilante la comprueba cada 10 segundos y la devuelve sola si se cae o queda anclada a otro monitor. Aspecto sin cambios. Pendiente firma de Sergio, prueba en maquina real y su OK antes de publicar.",
-  "paquete_url": "https://github.com/Canary-OS/canary-lite-updates/releases/download/v1.2.2/canaryos-lite-1.2.2.tar.gz",
+  "notas": "CanaryOS Lite 1.2.3: Canary Transit dentro del sistema con la misma cara que Android (mapa callejero, favorita, horario completo y aviso a la hora exacta) y Tienda arreglada: cada app con su boton Actualizar siempre visible y catalogo firmado. Pendiente firma de Sergio, prueba en VM/Dell y su OK antes de publicar.",
+  "paquete_url": "https://github.com/Canary-OS/canary-lite-updates/releases/download/v1.2.3/canaryos-lite-1.2.3.tar.gz",
   "postinst": "/usr/local/bin/canaryos-postinst-116",
   "reinicio": true,
-  "sha256": "620d6fe0cee089a9a14b93eb1b221c27b8935c4aae79f2e9e44c2b43d8a8e61f",
-  "tamano": 16966985,
-  "version": "1.2.2"
+  "sha256": "4e167fadc96d454e05eb2611b1cbd40215e14595541759d5f4d11a26df1361d6",
+  "tamano": 18671924,
+  "version": "1.2.3"
 }
