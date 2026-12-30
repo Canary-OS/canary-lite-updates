@@ -1,13 +1,13 @@
 {
   "canal": "lite",
   "fecha": "2026-12-30",
-  "firma": "YtmWIW8r9B7aPnA4ruJlj3awry9xqPqNytA5WhmSdWQo6Jw+p/a37Q29RuzVHAMBKIyivHNTbSOckfNKxu5VCw==",
+  "firma": "bl6hO2BthwOV52M5KcEqwao0N2IIrCDVdYuwxyFsy/zfNopP7Q31R0F6absht+Y4IMwBEXyJltC+MGpFb7t2AQ==",
   "firma_algoritmo": "ed25519",
-  "notas": "CanaryOS Lite 1.2.7: la barra inferior deja de desaparecer. El vigilante de la barra ahora busca la barra real en todo el arbol de ventanas y usa sus coordenadas reales, asi ya no la relanza cada pocos minutos creyendo que falta. Sin terminales: llega por Canary Update con su boton. Catalogo Lite de 15 apps firmado dentro del paquete, con Control de menores y Filtro Web 0.1.1 y sus logos nuevos.",
-  "paquete_url": "https://github.com/Canary-OS/canary-lite-updates/releases/download/v1.2.7/canaryos-lite-1.2.7.tar.gz",
+  "notas": "CanaryOS Lite 1.2.8: la barra inferior queda siempre visible y con su espacio reservado: las ventanas maximizadas paran encima de ella; solo un video o ventana realmente fullscreen puede taparla. Sin terminales: llega por Canary Update con su boton. Catalogo Lite de 15 apps firmado dentro del paquete, con Control de menores y Filtro Web 0.1.1 y sus logos nuevos.",
+  "paquete_url": "https://github.com/Canary-OS/canary-lite-updates/releases/download/v1.2.8/canaryos-lite-1.2.8.tar.gz",
   "postinst": "/usr/local/bin/canaryos-postinst-116",
   "reinicio": true,
-  "sha256": "b5b0ee9842453d08277100a5b113d9171801b8e172a2fa84be1f4cf5e0d29e96",
-  "tamano": 18748732,
-  "version": "1.2.7"
+  "sha256": "dd03b71f2cef0663908b31d0292ed3aef243a3642c3fa9b70f435bc84e12538f",
+  "tamano": 18749766,
+  "version": "1.2.8"
 }
