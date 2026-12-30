@@ -1,13 +1,13 @@
 {
   "canal": "lite",
-  "fecha": "2026-12-29",
-  "firma": "GcneuLyJDAvagawbX76AisAntIeH9HkGunK03jU3ZQB0omrbVsdAjt2Ong6zWJv2GWZqN3T/jNjZuzj4V8DlDw==",
+  "fecha": "2026-12-30",
+  "firma": "YtmWIW8r9B7aPnA4ruJlj3awry9xqPqNytA5WhmSdWQo6Jw+p/a37Q29RuzVHAMBKIyivHNTbSOckfNKxu5VCw==",
   "firma_algoritmo": "ed25519",
-  "notas": "CanaryOS Lite 1.2.6: barra inferior fija sin parpadear ni perderse en reposo; Tienda con botones visibles, Actualizar todas y sin duplicados en Escritorio e Inicio; Control de menores, WhatsApp en ventana propia y Canary Filtro Web descargables desde la Tienda, con Inicio tras instalarlos. Catalogo Lite de 15 apps con Canary Transit. Catalogo firmado dentro del paquete; solo falta la firma de este manifiesto.",
-  "paquete_url": "https://github.com/Canary-OS/canary-lite-updates/releases/download/v1.2.6/canaryos-lite-1.2.6.tar.gz",
+  "notas": "CanaryOS Lite 1.2.7: la barra inferior deja de desaparecer. El vigilante de la barra ahora busca la barra real en todo el arbol de ventanas y usa sus coordenadas reales, asi ya no la relanza cada pocos minutos creyendo que falta. Sin terminales: llega por Canary Update con su boton. Catalogo Lite de 15 apps firmado dentro del paquete, con Control de menores y Filtro Web 0.1.1 y sus logos nuevos.",
+  "paquete_url": "https://github.com/Canary-OS/canary-lite-updates/releases/download/v1.2.7/canaryos-lite-1.2.7.tar.gz",
   "postinst": "/usr/local/bin/canaryos-postinst-116",
   "reinicio": true,
-  "sha256": "1594288a31540c479cc814702629b2f47f0aedfdd74f8a2e037a412af58d99ba",
-  "tamano": 18569281,
-  "version": "1.2.6"
+  "sha256": "b5b0ee9842453d08277100a5b113d9171801b8e172a2fa84be1f4cf5e0d29e96",
+  "tamano": 18748732,
+  "version": "1.2.7"
 }
